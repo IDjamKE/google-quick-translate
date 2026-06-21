@@ -1,0 +1,8 @@
+# Google 划词翻译脚本 — 精简依赖
+# 安装: pip install -r requirements_quick.txt
+
+pyperclip>=1.8.2
+requests>=2.31.0
+keyboard>=0.13.5
+pystray>=0.19.5
+Pillow>=10.0.0

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
+
+# Runtime config (auto-generated)
+quick_translate_config.json
+
+# OS
+Thumbs.db
+Desktop.ini
